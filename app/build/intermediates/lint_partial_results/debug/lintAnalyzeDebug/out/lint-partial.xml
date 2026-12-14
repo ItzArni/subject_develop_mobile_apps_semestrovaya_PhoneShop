@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.0" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="ru.kemsu.phoneshop.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="drawable[shop(U),phone_121(U),phone_122(U),phone_123(U),phone_124(U),phone_125(U),phone_126(U),phone_127(U),phone_128(U),phone_129(U),phone_130(U),phone_131(U),phone_132(U),phone_133(U),phone_134(U),phone_135(U),phone_136(U)];;;;"/>
+    </map>
+
+</incidents>

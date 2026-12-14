@@ -1,0 +1,1 @@
+{"src/androidTest/java/ru/kemsu/phoneshop/ShopTest.kt":["ShopTest:ru.kemsu.phoneshop","stalePriceDoesNotCreateOrder:ru.kemsu.phoneshop.ShopTest","<init>:ru.kemsu.phoneshop.ShopTest","stockAndReceipt:ru.kemsu.phoneshop.ShopTest","offlineRestartAndRetry:ru.kemsu.phoneshop.ShopTest","close:ru.kemsu.phoneshop.ShopTest"]}

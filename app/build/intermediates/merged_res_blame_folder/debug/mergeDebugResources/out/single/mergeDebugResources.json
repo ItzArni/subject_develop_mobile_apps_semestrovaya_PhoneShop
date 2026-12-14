@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_133.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_133.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_123.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_123.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_121.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_121.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_127.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_127.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_135.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_135.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_125.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_125.webp"
+    },
+    {
+        "merged": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.phoneshop.app-debug-59:/drawable_shop.xml.flat",
+        "source": "/Users/genri/.gradle/daemon/8.10/ru.kemsu.phoneshop.app-main-61:/drawable/shop.xml"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_129.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_129.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_131.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_131.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_124.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_124.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_136.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_136.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_130.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_130.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_122.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_122.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_134.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_134.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_126.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_126.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_132.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_132.webp"
+    },
+    {
+        "merged": "ru.kemsu.phoneshop.app-debug-59:/drawable_phone_128.webp.flat",
+        "source": "ru.kemsu.phoneshop.app-main-61:/drawable/phone_128.webp"
+    }
+]

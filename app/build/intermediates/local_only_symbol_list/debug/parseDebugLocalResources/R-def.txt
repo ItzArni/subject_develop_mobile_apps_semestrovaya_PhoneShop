@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+drawable phone_121
+drawable phone_122
+drawable phone_123
+drawable phone_124
+drawable phone_125
+drawable phone_126
+drawable phone_127
+drawable phone_128
+drawable phone_129
+drawable phone_130
+drawable phone_131
+drawable phone_132
+drawable phone_133
+drawable phone_134
+drawable phone_135
+drawable phone_136
+drawable shop

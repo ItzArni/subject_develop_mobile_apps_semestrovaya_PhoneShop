@@ -1,0 +1,62 @@
+ru.kemsu.phoneshop.app-animation-core-release-0 /Users/genri/.gradle/caches/8.10/transforms/01246906bfe050f83d149c07939aaede/transformed/animation-core-release/res
+ru.kemsu.phoneshop.app-lifecycle-viewmodel-release-1 /Users/genri/.gradle/caches/8.10/transforms/024a17e2bbabe9f3d4c8f96606defc90/transformed/lifecycle-viewmodel-release/res
+ru.kemsu.phoneshop.app-graphics-path-1.0.1-2 /Users/genri/.gradle/caches/8.10/transforms/08728457e9cc9fb36bf3fa46f736b110/transformed/graphics-path-1.0.1/res
+ru.kemsu.phoneshop.app-foundation-layout-release-3 /Users/genri/.gradle/caches/8.10/transforms/0fe3329a917b9e5320ff704b0314e5d4/transformed/foundation-layout-release/res
+ru.kemsu.phoneshop.app-emoji2-1.3.0-4 /Users/genri/.gradle/caches/8.10/transforms/144bd65b3312587e48054252062ad0f2/transformed/emoji2-1.3.0/res
+ru.kemsu.phoneshop.app-ui-graphics-release-5 /Users/genri/.gradle/caches/8.10/transforms/1808c6acdb095b28b04bf1cb4014fe85/transformed/ui-graphics-release/res
+ru.kemsu.phoneshop.app-coil-base-2.7.0-6 /Users/genri/.gradle/caches/8.10/transforms/1b8e757655be2db2a8eb177f88b61bab/transformed/coil-base-2.7.0/res
+ru.kemsu.phoneshop.app-customview-poolingcontainer-1.0.0-7 /Users/genri/.gradle/caches/8.10/transforms/23cf844a323627605872891d7ea2bb30/transformed/customview-poolingcontainer-1.0.0/res
+ru.kemsu.phoneshop.app-ui-tooling-preview-release-8 /Users/genri/.gradle/caches/8.10/transforms/2b83f96f970d3af05f4e77b6c071ea0a/transformed/ui-tooling-preview-release/res
+ru.kemsu.phoneshop.app-startup-runtime-1.1.1-9 /Users/genri/.gradle/caches/8.10/transforms/2ecb217035a9c9ee528efef9e267576a/transformed/startup-runtime-1.1.1/res
+ru.kemsu.phoneshop.app-lifecycle-process-2.8.7-10 /Users/genri/.gradle/caches/8.10/transforms/327b746221c751e7ff2ed7246c7e8efb/transformed/lifecycle-process-2.8.7/res
+ru.kemsu.phoneshop.app-navigation-runtime-ktx-2.8.5-11 /Users/genri/.gradle/caches/8.10/transforms/3289f9811efa5b19e2ead7affb367b2e/transformed/navigation-runtime-ktx-2.8.5/res
+ru.kemsu.phoneshop.app-profileinstaller-1.3.1-12 /Users/genri/.gradle/caches/8.10/transforms/32e90a51b87678d872a932f86caf1a44/transformed/profileinstaller-1.3.1/res
+ru.kemsu.phoneshop.app-runtime-saveable-release-13 /Users/genri/.gradle/caches/8.10/transforms/391fd660d0692eeee02fdd0500a96c5f/transformed/runtime-saveable-release/res
+ru.kemsu.phoneshop.app-savedstate-ktx-1.2.1-14 /Users/genri/.gradle/caches/8.10/transforms/3e02c129690cb5c450d27575db3273f7/transformed/savedstate-ktx-1.2.1/res
+ru.kemsu.phoneshop.app-navigation-common-2.8.5-15 /Users/genri/.gradle/caches/8.10/transforms/43b2e24330a78c63ae305651f704fed0/transformed/navigation-common-2.8.5/res
+ru.kemsu.phoneshop.app-ui-test-manifest-1.7.2-16 /Users/genri/.gradle/caches/8.10/transforms/480906785f3d681ef5d2481461db614b/transformed/ui-test-manifest-1.7.2/res
+ru.kemsu.phoneshop.app-annotation-experimental-1.4.1-17 /Users/genri/.gradle/caches/8.10/transforms/492567f47361f33be34763e62bb5375b/transformed/annotation-experimental-1.4.1/res
+ru.kemsu.phoneshop.app-activity-1.8.2-18 /Users/genri/.gradle/caches/8.10/transforms/4acc24457adae5e6519b78b0aa2cd4d0/transformed/activity-1.8.2/res
+ru.kemsu.phoneshop.app-runtime-release-19 /Users/genri/.gradle/caches/8.10/transforms/4e8a6df705af943074cc178ca5355955/transformed/runtime-release/res
+ru.kemsu.phoneshop.app-lifecycle-viewmodel-savedstate-2.8.7-20 /Users/genri/.gradle/caches/8.10/transforms/53f13784d2dfd47e79dc8c84f5d586f7/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+ru.kemsu.phoneshop.app-activity-compose-1.8.2-21 /Users/genri/.gradle/caches/8.10/transforms/5f97140eb1a83b20ae5817cfab165bca/transformed/activity-compose-1.8.2/res
+ru.kemsu.phoneshop.app-material-release-22 /Users/genri/.gradle/caches/8.10/transforms/60926a80642b96224483cd9011760fa8/transformed/material-release/res
+ru.kemsu.phoneshop.app-navigation-runtime-2.8.5-23 /Users/genri/.gradle/caches/8.10/transforms/68c8e67a5daf8733b18a5c48d63ee76f/transformed/navigation-runtime-2.8.5/res
+ru.kemsu.phoneshop.app-room-runtime-release-24 /Users/genri/.gradle/caches/8.10/transforms/690205d3e9bb1931633a729b6b4fea8c/transformed/room-runtime-release/res
+ru.kemsu.phoneshop.app-savedstate-1.2.1-25 /Users/genri/.gradle/caches/8.10/transforms/6ca4ec115a4f28b766d797b89b130338/transformed/savedstate-1.2.1/res
+ru.kemsu.phoneshop.app-ui-tooling-data-release-26 /Users/genri/.gradle/caches/8.10/transforms/6cdec7d552c8baa41783acab8da4ac3e/transformed/ui-tooling-data-release/res
+ru.kemsu.phoneshop.app-core-1.13.1-27 /Users/genri/.gradle/caches/8.10/transforms/6fd793373d14101642b97ae485c6039a/transformed/core-1.13.1/res
+ru.kemsu.phoneshop.app-animation-release-28 /Users/genri/.gradle/caches/8.10/transforms/72e74dc6dee0cc6b7f51d6a8cffe3d4d/transformed/animation-release/res
+ru.kemsu.phoneshop.app-material-icons-core-release-29 /Users/genri/.gradle/caches/8.10/transforms/757ea4d6111f06f149fe588ddcec1ebb/transformed/material-icons-core-release/res
+ru.kemsu.phoneshop.app-ui-util-release-30 /Users/genri/.gradle/caches/8.10/transforms/7d2ce72034203cda252e90c80e1402b6/transformed/ui-util-release/res
+ru.kemsu.phoneshop.app-lifecycle-livedata-core-2.8.7-31 /Users/genri/.gradle/caches/8.10/transforms/80a961431aa40ac6b8741b664c434a3e/transformed/lifecycle-livedata-core-2.8.7/res
+ru.kemsu.phoneshop.app-activity-ktx-1.8.2-32 /Users/genri/.gradle/caches/8.10/transforms/8838609accbcd59891276cf315cb1b99/transformed/activity-ktx-1.8.2/res
+ru.kemsu.phoneshop.app-ui-unit-release-33 /Users/genri/.gradle/caches/8.10/transforms/9a7a2326bb176603ae96f9f92c5ae6a6/transformed/ui-unit-release/res
+ru.kemsu.phoneshop.app-sqlite-release-34 /Users/genri/.gradle/caches/8.10/transforms/9b58e1203352472e5c3f896add0fa77f/transformed/sqlite-release/res
+ru.kemsu.phoneshop.app-room-ktx-2.7.1-35 /Users/genri/.gradle/caches/8.10/transforms/9c67a4db207067a6342a2f1750d7d779/transformed/room-ktx-2.7.1/res
+ru.kemsu.phoneshop.app-lifecycle-runtime-ktx-release-36 /Users/genri/.gradle/caches/8.10/transforms/9d4725eb30c5a8c5393466badcf34268/transformed/lifecycle-runtime-ktx-release/res
+ru.kemsu.phoneshop.app-ui-geometry-release-37 /Users/genri/.gradle/caches/8.10/transforms/9e5b3419c7ff18ea5a01370bc1811236/transformed/ui-geometry-release/res
+ru.kemsu.phoneshop.app-material-ripple-release-38 /Users/genri/.gradle/caches/8.10/transforms/ae4896367ea0184511d3842326df5db1/transformed/material-ripple-release/res
+ru.kemsu.phoneshop.app-core-ktx-1.13.1-39 /Users/genri/.gradle/caches/8.10/transforms/b122133eaf323c1b0e51abe22bad215e/transformed/core-ktx-1.13.1/res
+ru.kemsu.phoneshop.app-foundation-release-40 /Users/genri/.gradle/caches/8.10/transforms/b675cc5a2a17033e2c06b29341e6f26a/transformed/foundation-release/res
+ru.kemsu.phoneshop.app-core-runtime-2.2.0-41 /Users/genri/.gradle/caches/8.10/transforms/bbaa58b38892d8a777e41ba35825cd4d/transformed/core-runtime-2.2.0/res
+ru.kemsu.phoneshop.app-sqlite-framework-release-42 /Users/genri/.gradle/caches/8.10/transforms/c776939db79caf253932834efb5fed98/transformed/sqlite-framework-release/res
+ru.kemsu.phoneshop.app-material3-release-43 /Users/genri/.gradle/caches/8.10/transforms/c7e495e074110d0c86aedc121fefec1f/transformed/material3-release/res
+ru.kemsu.phoneshop.app-lifecycle-viewmodel-ktx-2.8.7-44 /Users/genri/.gradle/caches/8.10/transforms/cf2a327748af5e05cf8f42273ccd3182/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+ru.kemsu.phoneshop.app-lifecycle-runtime-release-45 /Users/genri/.gradle/caches/8.10/transforms/d34a3279571728d50eb4606d16c3ef7c/transformed/lifecycle-runtime-release/res
+ru.kemsu.phoneshop.app-navigation-common-ktx-2.8.5-46 /Users/genri/.gradle/caches/8.10/transforms/e1c9678f6ba4917afaa83e43a725f1f6/transformed/navigation-common-ktx-2.8.5/res
+ru.kemsu.phoneshop.app-ui-text-release-47 /Users/genri/.gradle/caches/8.10/transforms/e351ecd83ea80da026935c140ad9eebe/transformed/ui-text-release/res
+ru.kemsu.phoneshop.app-lifecycle-viewmodel-compose-release-48 /Users/genri/.gradle/caches/8.10/transforms/e4771f2614641de23f8616dce6e49257/transformed/lifecycle-viewmodel-compose-release/res
+ru.kemsu.phoneshop.app-material-icons-extended-release-49 /Users/genri/.gradle/caches/8.10/transforms/ecae09b2bbaa93677ea274b0141c1fc7/transformed/material-icons-extended-release/res
+ru.kemsu.phoneshop.app-ui-tooling-release-50 /Users/genri/.gradle/caches/8.10/transforms/f27bd3a96a78218b55998c697b4b94cb/transformed/ui-tooling-release/res
+ru.kemsu.phoneshop.app-ui-release-51 /Users/genri/.gradle/caches/8.10/transforms/f610d9c8e3b0a8d0ba239d58e755487c/transformed/ui-release/res
+ru.kemsu.phoneshop.app-navigation-compose-2.8.5-52 /Users/genri/.gradle/caches/8.10/transforms/f95f7ecb4a403b2905b8cbdb58cb76c7/transformed/navigation-compose-2.8.5/res
+ru.kemsu.phoneshop.app-lifecycle-runtime-compose-release-53 /Users/genri/.gradle/caches/8.10/transforms/fba20433ac6ab73315975c14d8ab3555/transformed/lifecycle-runtime-compose-release/res
+ru.kemsu.phoneshop.app-appcompat-resources-1.6.1-54 /Users/genri/.gradle/caches/8.10/transforms/fc2de06eb2fe91eb054833171827f07a/transformed/appcompat-resources-1.6.1/res
+ru.kemsu.phoneshop.app-pngs-55 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/PhoneShop/app/build/generated/res/pngs/debug
+ru.kemsu.phoneshop.app-resValues-56 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/PhoneShop/app/build/generated/res/resValues/debug
+ru.kemsu.phoneshop.app-packageDebugResources-57 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/PhoneShop/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+ru.kemsu.phoneshop.app-packageDebugResources-58 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/PhoneShop/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+ru.kemsu.phoneshop.app-debug-59 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/PhoneShop/app/build/intermediates/merged_res/debug/mergeDebugResources
+ru.kemsu.phoneshop.app-debug-60 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/PhoneShop/app/src/debug/res
+ru.kemsu.phoneshop.app-main-61 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/PhoneShop/app/src/main/res
